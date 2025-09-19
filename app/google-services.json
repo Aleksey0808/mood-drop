@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "96807202389",
+    "project_id": "mood-drop-cdec6",
+    "storage_bucket": "mood-drop-cdec6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:96807202389:android:69fd46d8ee3f2f80332edc",
+        "android_client_info": {
+          "package_name": "com.ccoolormooddd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD41QfBzwoTHnCzg4YAfnK5U45rKJwCLF0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:96807202389:android:a0f8d1d572358f43332edc",
+        "android_client_info": {
+          "package_name": "com.mmoodddrroppp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD41QfBzwoTHnCzg4YAfnK5U45rKJwCLF0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
